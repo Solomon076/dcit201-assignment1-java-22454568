@@ -1,4 +1,4 @@
-// Name: <Solomon Mawuli Otsyina > | Student ID: 22454568 | Question 2
+// Name: Solomon Mawuli Otsyina | Student ID: 22454568 | Question 2
 
 public class Vehicle {
     public static final double RATE_PER_KM = 1.50;
