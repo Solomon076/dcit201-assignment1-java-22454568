@@ -1,4 +1,4 @@
-// Name: <Your Name> | Student ID: <StudentID> | Question 1
+// Name: Solomon Mawuli Otsyina | Student ID: 22454568 | Question 1
 
 public class WalletTest {
     public static void main(String[] args) {
